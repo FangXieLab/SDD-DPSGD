@@ -211,7 +211,7 @@ if __name__ == '__main__':
     parser.add_argument('--eps', default=3.0, type=float, help='privacy parameter epsilon')
     parser.add_argument('--delta', default=1e-3, type=float, help='desired delta')
     parser.add_argument('--sigma', default=None, type=float, help='desired sigma')
-    parser.add_argument('--batch_size', default=128, type=int, help='the size of a batch')
+    parser.add_argument('--batch_size', default=256, type=int, help='the size of a batch')
 
     parser.add_argument('--device', type=str, default='cuda', choices=['cpu', 'cuda'])
 
@@ -221,18 +221,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
 
 
-    args.clip = 50
-    args.eps = 16
-    args.n_epoch = 50
-    args.batch_size = 256
-    args.lr = 0.001
-    # args.Method = 'Auto-DP-SGD-SA'
 
-    # args.Method = 'DP-SGD'
-    args.Method = 'Auto-DPSGD-L'
-    # args.Method = 'SAD-DP-SGD'
-    #args.Method = 'DP-SGD-GA'
     DP_ISIC2019(args)
 
-    # args.eps = 3
-    # DPH_ISIC2019(args)
+

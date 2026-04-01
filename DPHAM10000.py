@@ -301,10 +301,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
 
-
-    args.eps = 3
-    args.clip = 50
-    args.Method = "SDD-DPSGD"
-
-    args.a = 0.5
     DPHAM10000(args)
